@@ -1,0 +1,17 @@
+{
+  "metrics": {
+    "namespace": "MonitoringStackProject",
+    "metrics_collected": {
+      "mem": {
+        "measurement": ["mem_used_percent"]
+      },
+      "disk": {
+        "measurement": ["used_percent"],
+        "resources": ["/"]
+      },
+      "swap": {
+        "measurement": ["swap_used_percent"]
+      }
+    }
+  }
+}
